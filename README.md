@@ -22,7 +22,7 @@ python k5_3_2_alpha.py
 
 | Abschnitt | Skript | Ausgabe |
 | --- | --- | --- |
-| 4.2–4.3 | [k4_pruefungen.py](k4_pruefungen.py) | Logik und M0 prüfen (optional) |
+| 4.2–4.3 | [k4_pruefungen.py](k4_pruefungen.py) | Logik und M0 prüfen |
 | 5.1.1 | [k5_1_1_antwortanteile.py](k5_1_1_antwortanteile.py) | Tab. 11, NVC-Vergleich |
 | 5.1.2 | [k5_1_2_h1.py](k5_1_2_h1.py) | Tab. 12–13 |
 | 5.1.3 | [k5_1_3_nachbarschaft.py](k5_1_3_nachbarschaft.py) | Tab. 14 |
